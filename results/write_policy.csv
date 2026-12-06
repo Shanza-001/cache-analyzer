@@ -1,0 +1,10 @@
+trace,mode,cpu_writes,mem_writes,mem_reads,miss_rate_pct
+matmul ikj,write-back + allocate,32768,372,8924,8.984
+matmul ikj,write-through + allocate,32768,32768,8924,8.984
+matmul ikj,write-through + no-allocate,32768,32768,8924,8.984
+quicksort,write-back + allocate,41976,969,1657,1.539
+quicksort,write-through + allocate,41976,41976,1657,1.539
+quicksort,write-through + no-allocate,41976,41976,1657,1.541
+random 32KB,write-back + allocate,20201,19613,87411,87.411
+random 32KB,write-through + allocate,20201,20201,87411,87.411
+random 32KB,write-through + no-allocate,20201,20201,69797,87.414

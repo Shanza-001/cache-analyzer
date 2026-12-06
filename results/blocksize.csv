@@ -1,0 +1,21 @@
+trace,block,miss_rate_pct,mem_traffic_kb,amat_cycles
+matmul ikj,16,17.715,274.9,8.795
+matmul ikj,32,8.984,278.9,5.312
+matmul ikj,64,4.619,286.8,3.587
+matmul ikj,128,2.436,302.5,2.754
+matmul ikj,256,1.345,334.0,2.399
+quicksort,16,3.071,51.6,2.351
+quicksort,32,1.539,51.8,1.739
+quicksort,64,0.771,51.9,1.432
+quicksort,128,0.386,51.9,1.278
+quicksort,256,0.198,53.2,1.206
+linked list,16,50.0,312.5,23.0
+linked list,32,49.015,612.7,24.527
+linked list,64,48.858,1221.4,28.36
+linked list,128,48.825,2441.2,36.154
+linked list,256,48.825,4882.5,51.778
+binary search,16,73.399,504.9,33.296
+binary search,32,67.338,926.3,33.322
+binary search,64,60.9,1675.6,35.104
+binary search,128,54.283,2987.0,40.084
+binary search,256,47.623,5241.0,50.528

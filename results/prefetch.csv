@@ -1,0 +1,25 @@
+trace,degree,miss_rate_pct,accuracy_pct,coverage_pct,extra_traffic_pct
+sequential,0,12.5,0.0,0.0,0.0
+sequential,1,6.25,100.0,50.0,0.0
+sequential,2,4.168,100.0,66.7,0.0
+sequential,4,2.5,100.0,80.0,0.0
+stride 128B,0,100.0,0.0,0.0,0.0
+stride 128B,1,100.0,0.0,0.0,100.0
+stride 128B,2,100.0,0.0,0.0,200.0
+stride 128B,4,50.0,25.0,50.0,150.0
+matmul ikj,0,8.984,0.0,0.0,0.0
+matmul ikj,1,4.619,97.6,48.6,1.5
+matmul ikj,2,3.157,96.1,64.9,3.1
+matmul ikj,4,2.046,90.0,77.2,9.7
+quicksort,0,1.539,0.0,0.0,0.0
+quicksort,1,0.775,99.4,49.7,0.4
+quicksort,2,0.519,99.3,66.3,0.7
+quicksort,4,0.316,98.8,79.5,1.4
+linked list,0,49.015,0.0,0.0,0.0
+linked list,1,48.73,1.7,0.6,97.6
+linked list,2,48.6,1.1,0.8,195.0
+linked list,4,48.68,0.6,0.7,390.8
+random 32KB,0,87.411,0.0,0.0,0.0
+random 32KB,1,87.603,6.7,-0.2,92.2
+random 32KB,2,87.666,4.7,-0.3,184.7
+random 32KB,4,87.664,2.9,-0.3,369.7
